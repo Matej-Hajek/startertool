@@ -80,7 +80,7 @@ void Application::connectToBroker(const QUrl &connection_url)
 		m_rpcConnection->disconnect();
 		m_rpcConnection->deleteLater();
 	}
-	m_rpcConnection = new shv::iotqt::rpc::ClientConnection(this);
+	m_rpcConnection = new shv::iotqt::rpc::ClientConnection("startertool", this);
 	connect(m_rpcConnection, &shv::iotqt::rpc::ClientConnection::rpcMessageReceived, this, &Application::onRpcMessageReceived);
 	connect(m_rpcConnection, &shv::iotqt::rpc::ClientConnection::brokerConnectedChanged, this, [this](bool is_connected) {
 		if (is_connected) {

@@ -1,6 +1,6 @@
 #pragma once
 
-#include <necrologlevel.h>
+#include <necrolog/necrologlevel.h>
 
 #include <QApplication>
 #include <QTimeZone>

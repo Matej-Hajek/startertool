@@ -19,7 +19,7 @@ import java.util.HashMap;
 public class SerialPort implements SerialInputOutputManager.Listener
 {
     //private enum UsbPermission { Unknown, Requested, Granted, Denied }
-    private static final String INTENT_ACTION_GRANT_USB = BuildConfig.APPLICATION_ID + ".GRANT_USB";
+    private static final String INTENT_ACTION_GRANT_USB = "org.quickbox.startertool.GRANT_USB";
     //private final BroadcastReceiver broadcastReceiver;
     private UsbSerialPort usbSerialPort = null;
     //private UsbPermission usbPermission = UsbPermission.Unknown;
